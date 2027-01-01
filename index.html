@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>eli</title>
-<link id="fontlink" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap">
+<link id="fontlink" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;display=swap">
 <!-- Everything about you lives in this block. Edit mode rewrites it for you. -->
 <script type="application/json" id="config">{
  "id": "bio-3731497823-636242195-828904496",
- "rev": 1798762599847,
+ "rev": 1798767393286,
  "name": "eli",
  "bio": [
   "dev"
@@ -35,7 +34,12 @@
    "url": "https://steamcommunity.com/profiles/76561199682765887/"
   }
  ],
- "songs": [],
+ "songs": [
+  {
+   "title": "starting over - lsd and the search for god (sped up)",
+   "file": "media/starting-over---lsd-and-the-search-for-god-sped-up-.mp3"
+  }
+ ],
  "shuffle": false,
  "volume": 50,
  "speed": 100,
@@ -199,26 +203,26 @@ figure{margin:0}figure img{width:100%;display:block;border-radius:2px}figcaption
 </head>
 <body class="closed">
 <canvas id="sea" aria-hidden="true"></canvas>
-<img id="bgimg" alt="" hidden>
-<video id="bgvid" muted loop playsinline hidden></video>
+<img id="bgimg" alt="" hidden="">
+<video id="bgvid" muted="" loop="" playsinline="" hidden=""></video>
 <div id="dim" aria-hidden="true"></div>
 <main id="page"><div id="card">
 <button id="moon" aria-label="Cat in the moon"></button>
 <h1 id="name"></h1>
 <p id="bio"></p>
 <div id="badges"></div>
-<div id="live" hidden><b></b><span></span></div>
+<div id="live" hidden=""><b></b><span></span></div>
 <nav id="links" aria-label="Links"></nav>
 <a id="down" href="#blocks">See more</a>
 </div></main>
 <div id="more">
 <div id="blocks"></div>
-<div id="views" hidden></div>
+<div id="views" hidden=""></div>
 </div>
 <div id="grain" aria-hidden="true"></div>
 <button id="enter"></button>
-<button id="openedit" class="btn" hidden>Edit my page</button>
-<aside id="ed" aria-label="Edit mode" hidden></aside>
+<button id="openedit" class="btn" hidden="">Edit my page</button>
+<aside id="ed" aria-label="Edit mode" hidden=""></aside>
 <dialog id="game"><canvas></canvas><div id="score">0</div><div id="gmsg"></div><button class="btn">Leave</button></dialog>
 <canvas id="fx" aria-hidden="true"></canvas>
 <script id="app">
@@ -580,6 +584,4 @@ $('#enter').onclick=()=>{document.body.classList.remove('closed');startMusic();i
 $('#openedit').onclick=edit;if(!web)$('#openedit').hidden=false;
 const hash=()=>{if(location.hash==='#edit'&&$('#ed').hidden)edit()};onhashchange=hash;hash();
 }
-</script>
-</body>
-</html>
+</script></body></html>
